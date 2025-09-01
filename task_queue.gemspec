@@ -10,7 +10,7 @@ Gem::Specification.new do |spec|
 
   spec.summary = 'Lightweight task queue system with Redis backend'
   spec.description = 'A simple, reliable task queue system built on Redis with retry logic, priority scheduling, and monitoring capabilities'
-  spec.homepage = 'https://github.com/yourusername/lightweight_task_queue'
+  spec.homepage = 'https://github.com/noworry-b-still/lightweight_task_queue'
   spec.license = 'MIT'
   spec.required_ruby_version = '>= 3.0.0'
 
