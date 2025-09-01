@@ -14,6 +14,3 @@ group :development, :test do
   gem 'rubocop', '~> 1.50'
   gem 'timecop', '~> 0.9'
 end
-
-# Specify the gemspec file
-gemspec
